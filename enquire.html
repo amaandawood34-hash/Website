@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Enquire | PTH Softech Karachi</title>
+<meta name="description" content="Ask PTH Softech about upcoming batches, course fees and timings in Karachi via WhatsApp.">
+<meta name="theme-color" content="#0e2a47">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Enquire | PTH Softech Karachi">
+<meta property="og:description" content="Ask PTH Softech about upcoming batches, course fees and timings in Karachi via WhatsApp.">
+<meta property="og:locale" content="en_PK">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/header.css">
+<link rel="stylesheet" href="../css/footer.css">
+<link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main id="top">
+  <section class="enquire" aria-labelledby="e-h">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <span>Enquire</span>
+      </nav>
+      <h1 id="e-h">Ask about a batch</h1>
+      <p class="lede">Fill in the form and your message opens in WhatsApp, ready to send to us.</p>
+      <form class="enquiry-form" id="form" novalidate>
+        <div>
+          <label for="n">Your name</label>
+          <input id="n" name="n" autocomplete="name" required>
+        </div>
+        <div>
+          <label for="p">Phone number</label>
+          <input id="p" name="p" type="tel" autocomplete="tel">
+        </div>
+        <div class="full">
+          <label for="c">I’m interested in</label>
+          <select id="c" name="c">
+            <option value="Digital Marketing">Digital Marketing</option>
+            <option value="Freelancing and E-commerce">Freelancing and E-commerce</option>
+            <option value="Web Development Basics">Web Development Basics</option>
+            <option value="Graphic Design and Video Editing">Graphic Design and Video Editing</option>
+            <option value="Digital Basics for Beginners">Digital Basics for Beginners</option>
+            <option value="Not sure yet">Not sure yet</option>
+          </select>
+        </div>
+        <div class="full">
+          <label for="m">Anything we should know? (optional)</label>
+          <textarea id="m" name="m"></textarea>
+        </div>
+        <div class="full">
+          <button class="btn primary" type="submit">Send on WhatsApp</button>
+        </div>
+        <p class="note full" id="note" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+<div id="site-footer"></div>
+<script src="../js/layout.js" data-root="../"></script>
+<script src="../js/site.js"></script>
+</body>
+</html>
